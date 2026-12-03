@@ -187,6 +187,24 @@ export const MUNICIPALITIES: Record<string, MunicipalityConfig> = {
     },
   },
 
+  // Twentse stad, geen getij en geen grote heide/bosgebieden binnen de
+  // gemeente: basisweer + pollen nadrukkelijk. Buienradar Twente (6290)
+  // ligt ~18 km, dichterbij dan Heino.
+  almelo: {
+    slug: 'almelo',
+    name: 'Almelo',
+    appName: 'AlmeloApp',
+    lat: 52.357,
+    lon: 6.663,
+    buienradarStation: 6290, // Twente
+    forecastModel: KNMI,
+    logoUrl: 'https://www.almeloapp.nl/wp-content/uploads/2025/10/Logo_tekst-1-scaled.png',
+    themeColor: THEME,
+    features: {
+      pollenProminent: true,
+    },
+  },
+
   almkerk: {
     slug: 'almkerk',
     name: 'Almkerk',
